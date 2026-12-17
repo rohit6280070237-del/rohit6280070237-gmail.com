@@ -1,0 +1,6 @@
+{
+  "name": "Era & Ever",
+  "description": "ERA & EVER by Rohit Rana is a Tokyo-inspired luxury streetwear brand offering oversized hoodies, tees, tanks, shirts, and bottoms. Era is Yours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
